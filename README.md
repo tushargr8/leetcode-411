@@ -25,4 +25,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
