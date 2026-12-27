@@ -20,16 +20,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Tree
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Array
 |  |
 | ------- |
@@ -45,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
@@ -60,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## String
 |  |
 | ------- |
