@@ -21,12 +21,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
+| [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
+| [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Tree
 |  |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
+| [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Array
 |  |
@@ -68,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## String
 |  |
