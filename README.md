@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/tushargr8/leetcode-411/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/tushargr8/leetcode-411/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/tushargr8/leetcode-411/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -54,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/tushargr8/leetcode-411/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
