@@ -34,15 +34,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/tushargr8/leetcode-411/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/tushargr8/leetcode-411/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -61,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/tushargr8/leetcode-411/tree/master/3894-traffic-signal-color) |
+## Greedy
+|  |
+| ------- |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 <!---LeetCode Topics End-->
