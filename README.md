@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/tushargr8/leetcode-411/tree/master/0319-bulb-switcher) |
+| [0507-perfect-number](https://github.com/tushargr8/leetcode-411/tree/master/0507-perfect-number) |
 | [3894-traffic-signal-color](https://github.com/tushargr8/leetcode-411/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
