@@ -46,10 +46,30 @@ public:
             return root;
         }
     }
+
+    /////// optimal  Iterative approach
+    TreeNode* lcaIter(TreeNode* root , int n1 , int n2){
+        while(root != nullptr){
+
+            if(n1 < root->val && n2 < root->val){
+                root = root->left;
+            }
+            else if(n2 > root->val && n1 > root->val){
+                root = root->right;
+            }
+            else{
+                return root;
+            }
+        }
+
+        return nullptr;
+    }
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
         // return lca(root , p -> val , q-> val);
 
-        return lcaBst(root , p -> val , q -> val);
+        // return lcaBst(root , p -> val , q -> val);
+
+        return lcaIter(root , p -> val , q -> val);
 
     }
 };
