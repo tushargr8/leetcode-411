@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/tushargr8/leetcode-411/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
 | [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0098-validate-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/tushargr8/leetcode-411/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
 | [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0113-path-sum-ii](https://github.com/tushargr8/leetcode-411/tree/master/0113-path-sum-ii) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/tushargr8/leetcode-411/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
 | [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -117,4 +120,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tushargr8/leetcode-411/tree/master/2053-kth-distinct-string-in-an-array) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
