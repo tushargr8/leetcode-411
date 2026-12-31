@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
+| [0687-longest-univalue-path](https://github.com/tushargr8/leetcode-411/tree/master/0687-longest-univalue-path) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tushargr8/leetcode-411/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/tushargr8/leetcode-411/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
+| [0687-longest-univalue-path](https://github.com/tushargr8/leetcode-411/tree/master/0687-longest-univalue-path) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tushargr8/leetcode-411/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/tushargr8/leetcode-411/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
+| [0687-longest-univalue-path](https://github.com/tushargr8/leetcode-411/tree/master/0687-longest-univalue-path) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tushargr8/leetcode-411/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/tushargr8/leetcode-411/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## DP on Trees
 |  |
 | ------- |
+| [0687-longest-univalue-path](https://github.com/tushargr8/leetcode-411/tree/master/0687-longest-univalue-path) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tushargr8/leetcode-411/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/tushargr8/leetcode-411/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
