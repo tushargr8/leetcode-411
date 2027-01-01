@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
+| [0450-delete-node-in-a-bst](https://github.com/tushargr8/leetcode-411/tree/master/0450-delete-node-in-a-bst) |
 | [0687-longest-univalue-path](https://github.com/tushargr8/leetcode-411/tree/master/0687-longest-univalue-path) |
 | [0700-search-in-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0700-search-in-a-binary-search-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tushargr8/leetcode-411/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/tushargr8/leetcode-411/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/tushargr8/leetcode-411/tree/master/0437-path-sum-iii) |
+| [0450-delete-node-in-a-bst](https://github.com/tushargr8/leetcode-411/tree/master/0450-delete-node-in-a-bst) |
 | [0687-longest-univalue-path](https://github.com/tushargr8/leetcode-411/tree/master/0687-longest-univalue-path) |
 | [0700-search-in-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0700-search-in-a-binary-search-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tushargr8/leetcode-411/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0278-first-bad-version](https://github.com/tushargr8/leetcode-411/tree/master/0278-first-bad-version) |
+| [0450-delete-node-in-a-bst](https://github.com/tushargr8/leetcode-411/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/tushargr8/leetcode-411/tree/master/0938-range-sum-of-bst) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
