@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/tushargr8/leetcode-411/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/tushargr8/leetcode-411/tree/master/0507-perfect-number) |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
 | [3894-traffic-signal-color](https://github.com/tushargr8/leetcode-411/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tushargr8/leetcode-411/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/tushargr8/leetcode-411/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tushargr8/leetcode-411/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3842-toggle-light-bulbs](https://github.com/tushargr8/leetcode-411/tree/master/3842-toggle-light-bulbs) |
@@ -129,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tushargr8/leetcode-411/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -170,4 +174,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/tushargr8/leetcode-411/tree/master/0278-first-bad-version) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/tushargr8/leetcode-411/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
