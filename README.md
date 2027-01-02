@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tushargr8/leetcode-411/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/tushargr8/leetcode-411/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tushargr8/leetcode-411/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tushargr8/leetcode-411/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/tushargr8/leetcode-411/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tushargr8/leetcode-411/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/tushargr8/leetcode-411/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tushargr8/leetcode-411/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/tushargr8/leetcode-411/tree/master/3894-traffic-signal-color) |
 ## Greedy
